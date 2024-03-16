@@ -12,4 +12,4 @@
 
 ### Установка
 Используйте скрипт для быстрой установки. Обязательно сохраните мнемонику от вашего кошелька после установки:
-`wget -q -O babylon.sh https://api.nodes.guru/babylon.sh && sudo chmod +x babylon.sh && ./babylon.sh && source $HOME/.bash_profile`
+`**wget -q -O babylon.sh https://api.nodes.guru/babylon.sh && sudo chmod +x babylon.sh && ./babylon.sh && source $HOME/.bash_profile**`
